@@ -1,0 +1,80 @@
+{
+  "cleaning_report": {
+    "raw_rows": 114000,
+    "raw_unique_track_ids": 89741,
+    "duplicate_track_id_rows": 24259,
+    "missing_per_column": {
+      "track_id": 0,
+      "artists": 1,
+      "album_name": 1,
+      "track_name": 1,
+      "popularity": 0,
+      "duration_ms": 0,
+      "explicit": 0,
+      "danceability": 0,
+      "energy": 0,
+      "key": 0,
+      "loudness": 0,
+      "mode": 0,
+      "speechiness": 0,
+      "acousticness": 0,
+      "instrumentalness": 0,
+      "liveness": 0,
+      "valence": 0,
+      "tempo": 0,
+      "time_signature": 0,
+      "track_genre": 0
+    },
+    "dropped_missing_text": 1,
+    "invalid_tempo_rows": 157,
+    "invalid_time_signature_rows": 163,
+    "too_short_rows": 16,
+    "dropped_invalid_audio": 177,
+    "rows_after_cleaning": 113822,
+    "unique_track_ids_after_cleaning": 89566,
+    "unique_songs": 81034,
+    "merged_by_track_id": 24256,
+    "merged_by_title_artist": 8532,
+    "song_genre_pairs": 99867
+  },
+  "model_features": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "valence",
+    "tempo"
+  ],
+  "explained_variance": [
+    0.3565036301138359,
+    0.17917378941315779,
+    0.1252182224224143,
+    0.11207672181241292,
+    0.1063515444402661,
+    0.062202333527514655,
+    0.040710031596227644,
+    0.01776372667417086
+  ],
+  "chosen_k": 6,
+  "k_overridden": false,
+  "silhouette": 0.21112037845066906,
+  "cluster_names": {
+    "1": "High valence \u00b7 High danceability",
+    "2": "Low acousticness \u00b7 High energy",
+    "3": "High acousticness \u00b7 Low energy",
+    "4": "High instrumentalness \u00b7 Low acousticness",
+    "5": "Low loudness \u00b7 High instrumentalness",
+    "6": "High speechiness \u00b7 High acousticness"
+  },
+  "cluster_sizes": {
+    "1": 25947,
+    "2": 20113,
+    "3": 17067,
+    "4": 10083,
+    "5": 6284,
+    "6": 1540
+  },
+  "random_state": 42
+}

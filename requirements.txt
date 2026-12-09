@@ -1,0 +1,9 @@
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=6.1
+streamlit>=1.40
+pyarrow>=15.0
+# Notebook-only (static PNG export for the written report) and tests
+kaleido>=1.0
+pytest>=8.0
